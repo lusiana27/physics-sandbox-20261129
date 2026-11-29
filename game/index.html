@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUMBLEWORKS — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">
+      <span class="logo">▣ TUMBLEWORKS</span>
+      <span class="tagline">Physics Sandbox — build it, break it, beat it</span>
+    </div>
+    <div class="stats">
+      <span class="stat"><label>SCORE</label><b id="statScore">0</b></span>
+      <span class="stat"><label>PARTS</label><b id="statParts">0</b></span>
+      <span class="stat"><label>CHAOS</label><b id="statChaos">0</b></span>
+      <span class="stat"><label>FPS</label><b id="statFps">60</b></span>
+      <span class="stat"><label>GRAVITY</label><b id="statGravity">NORMAL ↓</b></span>
+      <span class="stat"><label>TOOL</label><b id="statTool">Steel Ball</b></span>
+      <span class="stat"><label>MATERIAL</label><b id="statMat">Wood</b></span>
+    </div>
+  </header>
+
+  <div id="stage">
+    <aside id="toolbar" aria-label="Tools"></aside>
+    <div id="canvasWrap">
+      <canvas id="game" width="1280" height="720"></canvas>
+      <div id="challengeCard">
+        <div class="ch-head"><span id="chTitle">TOPPLE THE TOWER</span><span id="chPct">0%</span></div>
+        <div class="ch-bar-outer"><div id="chBar"></div></div>
+        <div id="chBlurb"></div>
+        <div id="chDetail">—</div>
+      </div>
+      <div id="controlsBar">
+        <button id="btnPause">⏸ Pause</button>
+        <button id="btnGravity">⇅ Flip Gravity</button>
+        <button id="btnClear">✕ Clear All</button>
+        <button id="btnReset">↺ Reset Scene</button>
+        <button id="btnSound">🔊 Sound on</button>
+      </div>
+    </div>
+    <aside id="sidePanel">
+      <h2>CHALLENGES</h2>
+      <div id="challengeList"></div>
+      <h2>HOW TO PLAY</h2>
+      <ul class="help">
+        <li><b>Click</b> to spawn the selected part at your cursor.</li>
+        <li><b>Drag</b> with the Plank tool to lay a plank at any angle.</li>
+        <li><b>Drag</b> with Grab to throw bodies around.</li>
+        <li><b>Scroll</b> to grow or shrink what you spawn.</li>
+        <li><b>1–9</b> switch tools · <b>Space</b> pause · <b>G</b> flip gravity · <b>C</b> clear.</li>
+        <li><b>Pin</b> nails a body in place — build on it, then unpin to drop it.</li>
+        <li>Bombs blow after 0.8s. Balloons float. Ice slides, rubber bounces.</li>
+      </ul>
+      <div class="tip">TIP: heavy steel balls topple towers; planks + pins make bridges that hold.</div>
+    </aside>
+  </div>
+
+  <footer id="bottombar">
+    <span>TUMBLEWORKS — an original physics sandbox. No network, no assets, all procedural.</span>
+    <span>Wheel = size · Right side = challenges · Build tall, aim true.</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
